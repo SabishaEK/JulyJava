@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-11-10T21:08:01 IST" name="Default suite" finished-at="2026-11-10T21:08:19 IST" duration-ms="17850">
+    <groups>
+    </groups>
+    <test started-at="2026-11-10T21:08:01 IST" name="Default test" finished-at="2026-11-10T21:08:19 IST" duration-ms="17850">
+      <class name="logintestdetails.pkg.logouttestdetails$Logouttdetails">
+        <test-method is-config="true" signature="preCondition()[pri:0, instance:logintestdetails.pkg.logouttestdetails$Logouttdetails@139982de]" started-at="2026-11-10T21:08:01 IST" name="preCondition" finished-at="2026-11-10T21:08:07 IST" duration-ms="6723" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- preCondition -->
+        <test-method signature="logout()[pri:0, instance:logintestdetails.pkg.logouttestdetails$Logouttdetails@139982de]" started-at="2026-11-10T21:08:07 IST" name="logout" finished-at="2026-11-10T21:08:18 IST" duration-ms="10885" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="postconditon()[pri:0, instance:logintestdetails.pkg.logouttestdetails$Logouttdetails@139982de]" started-at="2026-11-10T21:08:18 IST" name="postconditon" finished-at="2026-11-10T21:08:19 IST" duration-ms="193" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- postconditon -->
+      </class> <!-- logintestdetails.pkg.logouttestdetails$Logouttdetails -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
